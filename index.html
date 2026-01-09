@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>מבוא למערכות מידע וניהול נתונים</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Alef', sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    .hero {
+      height: 70vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                  url('https://images.unsplash.com/photo-1519681393784-d120267933ba') no-repeat center/cover;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .content p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    button {
+      padding: 12px 25px;
+      background-color: #ffcc00;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #e6b800;
+    }
+
+    .section {
+      padding: 60px 0;
+    }
+
+    .bg-light {
+      background-color: #fff;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #003366;
+    }
+
+    #trends ul {
+      list-style-type: disc;
+      margin-left: 20px;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+      
+      .content h2 {
+        font-size: 2rem;
+      }
+      
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Alef:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>מבוא למערכות מידע וניהול נתונים</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">בית</a></li>
+          <li><a href="#about">על הקורס</a></li>
+          <li><a href="#topics">נושאים מרכזיים</a></li>
+          <li><a href="#trends">מגמות מודרניות</a></li>
+          <li><a href="#contact">צור קשר</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="content">
+      <h2>ברוכים הבאים לקורס המוביל בישראל</h2>
+      <p>הכרות עם עקרונות יסוד של מערכות מידע, ניהול נתונים, אבטחת מידע, AI, Big Data ועוד.</p>
+      <button onclick="scrollToSection('#about')">התחל ללמוד</button>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>על הקורס</h2>
+      <p>הקורס "מבוא למערכות מידע וניהול נתונים" מיועד לכל מי שרוצה להבין את היסודות של תחום המידע והנתונים בעידן הדיגיטלי. במהלך הקורס תלמדו כיצד מאורגנים מערכות מידע, מהו ניהול נתונים אפקטיבי, כיצד מתבצעים ניתוחים, ואיך מתקדמים התחומים新兴ים כמו AI, Cloud Computing ו-Big Data.</p>
+    </div>
+  </section>
+
+  <section id="topics" class="section bg-light">
+    <div class="container">
+      <h2>נושאים מרכזיים</h2>
+      <div class="cards">
+        <div class="card"><h3>מערכות מידע ארגוניות</h3><p>מבנה, פונקציות ושימושים.</p></div>
+        <div class="card"><h3>ניהול מסדי נתונים</h3><p>SQL, NoSQL, תכנון וניהול נתונים.</p></div>
+        <div class="card"><h3>אבטחת מידע</h3><p>אבטחה, פרטיות ומניעת חדירות.</p></div>
+        <div class="card"><h3>אינטליגנציה העסקית BI</h3><p>ניתוח נתונים והצגת תובנות.</p></div>
+        <div class="card"><h3>AI ו-Big Data</h3><p>שימוש בנתונים על מנת להניע החלטות.</p></div>
+        <div class="card"><h3>עננים וחישוב מבוזר</h3><p>AWS, Azure, Google Cloud.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trends" class="section">
+    <div class="container">
+      <h2>מגמות מודרניות</h2>
+      <ul>
+        <li>אינטליגנציה מלאכותית (AI) ולמידת מכונה</li>
+        <li>빅 דאטה –大数据</li>
+        <li>אחסון בענן (Cloud Storage)</li>
+        <li>Privacidade e conformidade (GDPR, Cybersecurity)</li>
+        <li>Data Governance & Ethics</li>
+        <li>Low-code / No-code Platforms</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="container">
+      <p>&copy; 2025 מבוא למערכות מידע וניהול נתונים | כל הזכויות שמורות</p>
+      <p>📧 צור קשר: info@mis-course.co.il</p>
+    </div>
+  </footer>
+
+  <script>
+    function scrollToSection(selector) {
+      document.querySelector(selector).scrollIntoView({
+        behavior: 'smooth'
+      });
+    }
+  </script>
+</body>
+</html>
